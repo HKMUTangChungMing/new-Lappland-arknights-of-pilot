@@ -6,4 +6,3 @@
 
 
 
-<img width="1107" height="620" alt="Z" src="https://github.com/user-attachments/assets/2582b686-b813-41cb-9fa4-c941638d6ae8" />
